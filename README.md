@@ -20,7 +20,6 @@ Work in progress. Tested so far:
 | `assets/animations/dragons-formation-1.gif` ... `-3.gif` | Header banner layers: a formation of three dragons flying right, one GIF per dragon so they stay light. |
 | `assets/animations/dragon-solo.gif` | Header banner layer: one dragon flying either direction, with long rests between passes. |
 | `assets/animations/dragon-loop.gif` | Header banner layer: a Night Fury or Light Fury doing a loop-the-loop. |
-| `assets/animations/mist.gif` | A seamless 256x64 tile of drifting mist, repeated along the bottom of the footer. |
 | `assets/alphabet/` | Optional extras, not used by the skin: the book's Viking alphabet as PNGs (`a`..`z`; `ij` and `uvw` share a glyph, as in the source chart). |
 
 The header dragons are my own simplified silhouettes of the show's species, in their canon colours: Night Fury (black, green glow), Light Fury (silver-white), Deadly Nadder (blue, yellow spikes), Monstrous Nightmare (red-orange), Gronckle (brown) and Hideous Zippleback (green, two heads). Each pass picks a species, so the same GIF shows different dragons over time.
@@ -31,7 +30,7 @@ The header dragons are my own simplified silhouettes of the show's species, in t
 2. Paste the contents of `skin/httyd-frost-site.css` into the CSS box and save.
 3. Click **Use** on the skin.
 
-> The snow, dragon and mist GIFs are external images, so AO3 will not approve this skin for **public** sharing. This is a personal skin, so that does not matter here. The snow rules must stay the last two rules in the CSS; the header dragon layers and the footer mist sit just above them.
+> The snow and dragon GIFs are external images, so AO3 will not approve this skin for **public** sharing. This is a personal skin, so that does not matter here. The snow rules must stay the last two rules in the CSS; the header dragon layers sit just above them.
 
 ## AO3 skin limits that shaped the design
 

@@ -1271,14 +1271,11 @@ body {
 #header h1.heading, #header .heading {
   padding-bottom: 3em;
 }
-#footer {
-  background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/mist.gif'), linear-gradient(180deg, var(--slate) 0%, var(--night) 100%);
+#footer * {
+  background: transparent;
 }
-#footer {
-  background-repeat: repeat-x, repeat;
-}
-#footer {
-  background-position: left bottom, 0 0;
+#footer * {
+  box-shadow: none;
 }
 body {
   background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/snow.gif'), radial-gradient(ellipse at 15% 0%, rgba(126,224,90,0.10) 0%, rgba(126,224,90,0) 40%), radial-gradient(ellipse at 85% 0%, rgba(156,201,219,0.16) 0%, rgba(156,201,219,0) 45%), linear-gradient(180deg, var(--night) 0%, var(--slate) 100%);
