@@ -141,196 +141,6 @@ li.blurb dl.stats {
   color: var(--mist);
 }
 
-ul.required-tags li span.rating {
-  display: block;
-}
-ul.required-tags li span.rating {
-  position: relative;
-}
-ul.required-tags li span.rating {
-  box-sizing: border-box;
-}
-ul.required-tags li span.rating {
-  width: 2.1em;
-}
-ul.required-tags li span.rating {
-  height: 2.1em;
-}
-ul.required-tags li span.rating {
-  border-radius: 50%;
-}
-ul.required-tags li span.rating {
-  background: var(--slate-lt);
-}
-ul.required-tags li span.rating {
-  border: 2px solid var(--mist);
-}
-ul.required-tags li span.rating {
-  color: var(--frost);
-}
-ul.required-tags li span.rating {
-  text-align: center;
-}
-ul.required-tags li span.rating {
-  line-height: 1.8em;
-}
-ul.required-tags li span.rating {
-  cursor: help;
-}
-ul.required-tags li span.rating {
-  transition: box-shadow 0.4s, border-color 0.4s;
-}
-ul.required-tags li span.rating:before {
-  font-family: "Segoe UI Symbol", "Noto Sans Runic", "Apple Symbols", Georgia, serif;
-}
-ul.required-tags li span.rating:before {
-  font-size: 1.15em;
-}
-ul.required-tags li span.rating:after {
-  position: absolute;
-}
-ul.required-tags li span.rating:after {
-  left: 2.8em;
-}
-ul.required-tags li span.rating:after {
-  top: 0.15em;
-}
-ul.required-tags li span.rating:after {
-  z-index: 5;
-}
-ul.required-tags li span.rating:after {
-  white-space: nowrap;
-}
-ul.required-tags li span.rating:after {
-  padding: 0 0.7em;
-}
-ul.required-tags li span.rating:after {
-  line-height: 1.7em;
-}
-ul.required-tags li span.rating:after {
-  font-size: 0.8em;
-}
-ul.required-tags li span.rating:after {
-  font-family: Georgia, Palatino, serif;
-}
-ul.required-tags li span.rating:after {
-  font-style: italic;
-}
-ul.required-tags li span.rating:after {
-  background: var(--night);
-}
-ul.required-tags li span.rating:after {
-  color: var(--frost);
-}
-ul.required-tags li span.rating:after {
-  border: 1px solid var(--mist);
-}
-ul.required-tags li span.rating:after {
-  border-radius: 1em;
-}
-ul.required-tags li span.rating:after {
-  opacity: 0;
-}
-ul.required-tags li span.rating:after {
-  transition: opacity 0.3s;
-}
-ul.required-tags li span.rating:hover:after {
-  opacity: 1;
-}
-ul.required-tags li span.rating.rating-general-audience {
-  border-color: var(--glacier);
-}
-ul.required-tags li span.rating.rating-general-audience {
-  background: rgba(156,201,219,0.12);
-}
-ul.required-tags li span.rating.rating-general-audience {
-  box-shadow: 0 0 0.7em rgba(156,201,219,0.45);
-}
-ul.required-tags li span.rating.rating-general-audience:before {
-  content: "ᛟ";
-}
-ul.required-tags li span.rating.rating-general-audience:after {
-  content: "Boulder class";
-}
-ul.required-tags li span.rating.rating-general-audience:after {
-  border-color: var(--glacier);
-}
-ul.required-tags li span.rating.rating-teen {
-  border-color: var(--toothless);
-}
-ul.required-tags li span.rating.rating-teen {
-  background: rgba(126,224,90,0.14);
-}
-ul.required-tags li span.rating.rating-teen {
-  box-shadow: 0 0 0.7em rgba(126,224,90,0.55);
-}
-ul.required-tags li span.rating.rating-teen:before {
-  content: "ᚱ";
-}
-ul.required-tags li span.rating.rating-teen:after {
-  content: "Tracker class";
-}
-ul.required-tags li span.rating.rating-teen:after {
-  border-color: var(--toothless);
-}
-ul.required-tags li span.rating.rating-mature {
-  border-color: var(--ember);
-}
-ul.required-tags li span.rating.rating-mature {
-  background: rgba(255,138,61,0.16);
-}
-ul.required-tags li span.rating.rating-mature {
-  box-shadow: 0 0 0.7em rgba(255,138,61,0.65);
-}
-ul.required-tags li span.rating.rating-mature:before {
-  content: "ᚲ";
-}
-ul.required-tags li span.rating.rating-mature:after {
-  content: "Stoker class";
-}
-ul.required-tags li span.rating.rating-mature:after {
-  border-color: var(--ember);
-}
-ul.required-tags li span.rating.rating-explicit {
-  border-color: var(--plasma);
-}
-ul.required-tags li span.rating.rating-explicit {
-  background: rgba(142,162,255,0.20);
-}
-ul.required-tags li span.rating.rating-explicit {
-  box-shadow: 0 0 0.7em rgba(142,162,255,0.95);
-}
-ul.required-tags li span.rating.rating-explicit:before {
-  content: "ᛏ";
-}
-ul.required-tags li span.rating.rating-explicit:after {
-  content: "Strike class";
-}
-ul.required-tags li span.rating.rating-explicit:after {
-  border-color: var(--plasma);
-}
-ul.required-tags li span.rating.rating-notrated {
-  border-color: var(--mist);
-}
-ul.required-tags li span.rating.rating-notrated {
-  background: rgba(111,143,165,0.05);
-}
-ul.required-tags li span.rating.rating-notrated {
-  box-shadow: 0 0 0.7em rgba(111,143,165,0.20);
-}
-ul.required-tags li span.rating.rating-notrated:before {
-  content: "ᚹ";
-}
-ul.required-tags li span.rating.rating-notrated:after {
-  content: "Mystery class";
-}
-ul.required-tags li span.rating.rating-notrated:after {
-  border-color: var(--mist);
-}
-ul.required-tags li span.rating.rating-notrated {
-  border-style: dashed;
-}
-
 input {
   background: var(--night);
 }
@@ -633,67 +443,6 @@ ul.menu li a:hover {
   border: 1px solid var(--mist);
 }
 
-span.rating-general-audience:before {
-  content: "ᛟ";
-}
-.rating-general-audience:before {
-  content: "ᛟ";
-}
-span.rating-general-audience:before {
-  font-family: "Segoe UI Symbol", "Noto Sans Runic", "Apple Symbols", Georgia, serif;
-}
-span.rating-general-audience:before {
-  font-size: 1.15em;
-}
-span.rating-teen:before {
-  content: "ᚱ";
-}
-.rating-teen:before {
-  content: "ᚱ";
-}
-span.rating-teen:before {
-  font-family: "Segoe UI Symbol", "Noto Sans Runic", "Apple Symbols", Georgia, serif;
-}
-span.rating-teen:before {
-  font-size: 1.15em;
-}
-span.rating-mature:before {
-  content: "ᚲ";
-}
-.rating-mature:before {
-  content: "ᚲ";
-}
-span.rating-mature:before {
-  font-family: "Segoe UI Symbol", "Noto Sans Runic", "Apple Symbols", Georgia, serif;
-}
-span.rating-mature:before {
-  font-size: 1.15em;
-}
-span.rating-explicit:before {
-  content: "ᛏ";
-}
-.rating-explicit:before {
-  content: "ᛏ";
-}
-span.rating-explicit:before {
-  font-family: "Segoe UI Symbol", "Noto Sans Runic", "Apple Symbols", Georgia, serif;
-}
-span.rating-explicit:before {
-  font-size: 1.15em;
-}
-span.rating-notrated:before {
-  content: "ᚹ";
-}
-.rating-notrated:before {
-  content: "ᚹ";
-}
-span.rating-notrated:before {
-  font-family: "Segoe UI Symbol", "Noto Sans Runic", "Apple Symbols", Georgia, serif;
-}
-span.rating-notrated:before {
-  font-size: 1.15em;
-}
-
 #main ul.index {
   background: transparent;
 }
@@ -766,4 +515,469 @@ span.rating-notrated:before {
 }
 #main button {
   border: 1px solid var(--mist);
+}
+
+body textarea {
+  background: var(--night);
+}
+body textarea {
+  color: var(--frost);
+}
+body textarea:focus {
+  background: var(--night);
+}
+body textarea:focus {
+  color: var(--frost);
+}
+body textarea:focus {
+  border: 1px solid var(--toothless);
+}
+body textarea:focus {
+  box-shadow: 0 0 0.6em rgba(126,224,90,0.5);
+}
+body textarea:hover {
+  background: var(--night);
+}
+body textarea:active {
+  background: var(--night);
+}
+#main textarea, #main textarea:focus, #main textarea:hover, #main textarea:active {
+  background: var(--night);
+}
+#main textarea, #main textarea:focus, #main textarea:hover, #main textarea:active {
+  color: var(--frost);
+}
+body input:focus {
+  background: var(--night);
+}
+body input:focus {
+  color: var(--frost);
+}
+body select:focus {
+  background: var(--night);
+}
+body select:focus {
+  color: var(--frost);
+}
+
+#main p.notice, #main .notice {
+  background: rgba(156,201,219,0.10);
+}
+#main p.notice, #main .notice {
+  border: 1px solid var(--mist);
+}
+#main p.notice, #main .notice {
+  color: var(--glacier);
+}
+#main p.notice, #main .notice {
+  box-shadow: none;
+}
+
+body legend, #main fieldset legend {
+  background: var(--slate-lt);
+}
+body legend, #main fieldset legend {
+  color: var(--glacier);
+}
+body legend, #main fieldset legend {
+  border: 1px solid var(--mist);
+}
+body legend, #main fieldset legend {
+  box-shadow: none;
+}
+
+#main .actions .current, #main .actions span.current, #main .actions li.current, #main .actions a.current {
+  background: rgba(126,224,90,0.18);
+}
+#main .actions .current, #main .actions span.current, #main .actions li.current, #main .actions a.current {
+  color: var(--frost);
+}
+#main .actions .current, #main .actions span.current, #main .actions li.current, #main .actions a.current {
+  border: 1px solid var(--toothless);
+}
+#main .actions .current, #main .actions span.current, #main .actions li.current, #main .actions a.current {
+  box-shadow: none;
+}
+#main .actions li.current a {
+  color: var(--frost);
+}
+
+#header input {
+  background: var(--night);
+}
+#header input {
+  color: var(--frost);
+}
+#header input {
+  border: 1px solid var(--mist);
+}
+#header input:focus {
+  background: var(--night);
+}
+#header input:focus {
+  border: 1px solid var(--toothless);
+}
+#header form input {
+  background: var(--night);
+}
+#header form input {
+  color: var(--frost);
+}
+#header form button {
+  background: var(--slate-lt);
+}
+#header form button {
+  color: var(--frost);
+}
+#header form button {
+  border: 1px solid var(--mist);
+}
+
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  display: block;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  position: relative;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  box-sizing: border-box;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  width: 1.8em;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  height: 1.8em;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  margin: 0;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  border: 1px solid var(--night);
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  border-radius: 0;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  background: var(--slate-lt);
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  color: #ffffff;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  text-align: center;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  line-height: 1.6em;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  cursor: help;
+}
+ul.required-tags li span.rating, ul.required-tags li span.warnings, ul.required-tags li span.category, ul.required-tags li span.iswip {
+  box-shadow: inset 0 0 0.3em rgba(219,232,238,0.30);
+}
+ul.required-tags li span.rating:before, ul.required-tags li span.warnings:before, ul.required-tags li span.category:before, ul.required-tags li span.iswip:before {
+  font-family: "Segoe UI Symbol", "Noto Sans Runic", "Apple Symbols", Georgia, serif;
+}
+ul.required-tags li span.rating:before, ul.required-tags li span.warnings:before, ul.required-tags li span.category:before, ul.required-tags li span.iswip:before {
+  font-size: 1.1em;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  position: absolute;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  left: 4em;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  top: 0.1em;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  z-index: 20;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  white-space: nowrap;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  padding: 0 0.7em;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  line-height: 1.6em;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  font-size: 0.8em;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  font-family: Georgia, Palatino, serif;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  font-weight: bold;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  color: #ffffff;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  border: 1px solid var(--night);
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  box-shadow: 0 0 0.6em rgba(0,0,0,0.7);
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  opacity: 0;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  transition: opacity 0.3s;
+}
+ul.required-tags li span.rating:hover:after, ul.required-tags li span.warnings:hover:after, ul.required-tags li span.category:hover:after, ul.required-tags li span.iswip:hover:after {
+  opacity: 1;
+}
+ul.required-tags li span.rating-general-audience {
+  background: #7ba800;
+}
+ul.required-tags li span.rating-general-audience:before {
+  content: "ᛟ";
+}
+ul.required-tags li span.rating-general-audience:after {
+  content: "General Audiences";
+}
+ul.required-tags li span.rating-general-audience:after {
+  background: #7ba800;
+}
+ul.required-tags li span.rating-teen {
+  background: #e8d100;
+}
+ul.required-tags li span.rating-teen:before {
+  content: "ᚱ";
+}
+ul.required-tags li span.rating-teen:after {
+  content: "Teen And Up Audiences";
+}
+ul.required-tags li span.rating-teen:after {
+  background: #e8d100;
+}
+ul.required-tags li span.rating-mature {
+  background: #e87600;
+}
+ul.required-tags li span.rating-mature:before {
+  content: "ᚲ";
+}
+ul.required-tags li span.rating-mature:after {
+  content: "Mature";
+}
+ul.required-tags li span.rating-mature:after {
+  background: #e87600;
+}
+ul.required-tags li span.rating-explicit {
+  background: #a30a0a;
+}
+ul.required-tags li span.rating-explicit:before {
+  content: "ᛏ";
+}
+ul.required-tags li span.rating-explicit:after {
+  content: "Explicit";
+}
+ul.required-tags li span.rating-explicit:after {
+  background: #a30a0a;
+}
+ul.required-tags li span.rating-notrated {
+  background: var(--slate-lt);
+}
+ul.required-tags li span.rating-notrated:before {
+  content: "ᚹ";
+}
+ul.required-tags li span.rating-notrated:after {
+  content: "Not Rated";
+}
+ul.required-tags li span.rating-notrated:after {
+  background: var(--slate-lt);
+}
+ul.required-tags li span.rating-notrated {
+  color: var(--mist);
+}
+ul.required-tags li span.rating-notrated:after {
+  color: var(--frost);
+}
+ul.required-tags li span.rating-notrated:after {
+  border-color: var(--mist);
+}
+ul.required-tags li span.category-femslash {
+  background: #c8102e;
+}
+ul.required-tags li span.category-femslash:before {
+  content: "ᛒ";
+}
+ul.required-tags li span.category-femslash:after {
+  content: "F/F";
+}
+ul.required-tags li span.category-femslash:after {
+  background: #c8102e;
+}
+ul.required-tags li span.category-het {
+  background: #6b1a4d;
+}
+ul.required-tags li span.category-het:before {
+  content: "ᚷ";
+}
+ul.required-tags li span.category-het:after {
+  content: "F/M";
+}
+ul.required-tags li span.category-het:after {
+  background: #6b1a4d;
+}
+ul.required-tags li span.category-gen {
+  background: #8dc100;
+}
+ul.required-tags li span.category-gen:before {
+  content: "ᚺ";
+}
+ul.required-tags li span.category-gen:after {
+  content: "Gen";
+}
+ul.required-tags li span.category-gen:after {
+  background: #8dc100;
+}
+ul.required-tags li span.category-slash {
+  background: #0b4fc4;
+}
+ul.required-tags li span.category-slash:before {
+  content: "ᛗ";
+}
+ul.required-tags li span.category-slash:after {
+  content: "M/M";
+}
+ul.required-tags li span.category-slash:after {
+  background: #0b4fc4;
+}
+ul.required-tags li span.category-multi {
+  background: #7a1a8a;
+}
+ul.required-tags li span.category-multi:before {
+  content: "ᛇ";
+}
+ul.required-tags li span.category-multi:after {
+  content: "Multi";
+}
+ul.required-tags li span.category-multi:after {
+  background: #7a1a8a;
+}
+ul.required-tags li span.category-other {
+  background: #000000;
+}
+ul.required-tags li span.category-other:before {
+  content: "ᛜ";
+}
+ul.required-tags li span.category-other:after {
+  content: "Other";
+}
+ul.required-tags li span.category-other:after {
+  background: #000000;
+}
+ul.required-tags li span.category-none {
+  background: var(--slate-lt);
+}
+ul.required-tags li span.category-none:before {
+  content: "";
+}
+ul.required-tags li span.category-none:after {
+  content: "No Category";
+}
+ul.required-tags li span.category-none:after {
+  background: var(--slate-lt);
+}
+ul.required-tags li span.category-none {
+  color: var(--mist);
+}
+ul.required-tags li span.category-none:after {
+  color: var(--frost);
+}
+ul.required-tags li span.category-none:after {
+  border-color: var(--mist);
+}
+ul.required-tags li span.warning-choosenotto {
+  background: #e87600;
+}
+ul.required-tags li span.warning-choosenotto:before {
+  content: "ᚹ";
+}
+ul.required-tags li span.warning-choosenotto:after {
+  content: "Creator Chose Not To Use Archive Warnings";
+}
+ul.required-tags li span.warning-choosenotto:after {
+  background: #e87600;
+}
+ul.required-tags li span.warning-yes {
+  background: #a30a0a;
+}
+ul.required-tags li span.warning-yes:before {
+  content: "ᛉ";
+}
+ul.required-tags li span.warning-yes:after {
+  content: "Archive Warnings Apply";
+}
+ul.required-tags li span.warning-yes:after {
+  background: #a30a0a;
+}
+ul.required-tags li span.warning-no {
+  background: var(--slate-lt);
+}
+ul.required-tags li span.warning-no:before {
+  content: "ᛁ";
+}
+ul.required-tags li span.warning-no:after {
+  content: "No Archive Warnings Apply";
+}
+ul.required-tags li span.warning-no:after {
+  background: var(--slate-lt);
+}
+ul.required-tags li span.warning-no {
+  color: var(--mist);
+}
+ul.required-tags li span.warning-no:after {
+  color: var(--frost);
+}
+ul.required-tags li span.warning-no:after {
+  border-color: var(--mist);
+}
+ul.required-tags li span.complete-no {
+  background: #b01020;
+}
+ul.required-tags li span.complete-no:before {
+  content: "ᚱ";
+}
+ul.required-tags li span.complete-no:after {
+  content: "Work in Progress";
+}
+ul.required-tags li span.complete-no:after {
+  background: #b01020;
+}
+ul.required-tags li span.complete-yes {
+  background: #6fb000;
+}
+ul.required-tags li span.complete-yes:before {
+  content: "ᛟ";
+}
+ul.required-tags li span.complete-yes:after {
+  content: "Complete Work";
+}
+ul.required-tags li span.complete-yes:after {
+  background: #6fb000;
+}
+ul.required-tags li span.rating-teen {
+  color: #2a2400;
+}
+ul.required-tags li span.rating-teen:after {
+  color: #2a2400;
+}
+ul.required-tags li span.category-multi {
+  background-image: linear-gradient(#8dc100,#8dc100), linear-gradient(#7a1a8a,#7a1a8a), linear-gradient(#c8102e,#c8102e), linear-gradient(#0b4fc4,#0b4fc4);
+}
+ul.required-tags li span.category-multi {
+  background-size: 50% 50%;
+}
+ul.required-tags li span.category-multi {
+  background-position: 0 0, 100% 0, 0 100%, 100% 100%;
+}
+ul.required-tags li span.category-multi {
+  background-repeat: no-repeat;
+}
+ul.required-tags li span.rating:after, ul.required-tags li span.warnings:after, ul.required-tags li span.category:after, ul.required-tags li span.iswip:after {
+  content: attr(title);
 }
