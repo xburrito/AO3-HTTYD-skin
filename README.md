@@ -15,7 +15,8 @@ Work in progress. Tested so far:
 
 | Path | What it is |
 |---|---|
-| `skin/httyd-frost-site.css` | The site skin. Paste into AO3 (Skins, then Create Site Skin). |
+| `skin/httyd-frost-site.css` | The whole site skin, including the falling-snow background. Paste into AO3 (Skins, then Create Site Skin). The snow rules are deliberately the **last** block, so they override the earlier background. Keep them last when editing. |
+| `assets/animations/snow.gif` | The seamless falling-snow tile that the skin loads from this repo's raw GitHub URL. |
 | `assets/alphabet/` | Optional extras, not used by the skin: the book's Viking alphabet as PNGs (`a`..`z`; `ij` and `uvw` share a glyph, as in the source chart). |
 
 ## Using the skin
@@ -23,6 +24,8 @@ Work in progress. Tested so far:
 1. On AO3: **Dashboard, Skins, Create Site Skin**.
 2. Paste the contents of `skin/httyd-frost-site.css` into the CSS box and save.
 3. Click **Use** on the skin.
+
+> The snow GIF is an external image, so AO3 will not approve this skin for **public** sharing. It works fine as a personal skin. To get a public-safe version, delete the last block of `skin/httyd-frost-site.css` (the `background-image: url(...)` rule and the `background-attachment: scroll, fixed...` rule after it).
 
 ## AO3 skin limits that shaped the design
 

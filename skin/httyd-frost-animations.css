@@ -1,6 +1,0 @@
-body {
-  background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/snow.gif'), radial-gradient(ellipse at 15% 0%, rgba(126,224,90,0.10) 0%, rgba(126,224,90,0) 40%), radial-gradient(ellipse at 85% 0%, rgba(156,201,219,0.16) 0%, rgba(156,201,219,0) 45%), linear-gradient(180deg, var(--night) 0%, var(--slate) 100%);
-}
-body {
-  background-attachment: scroll, fixed, fixed, fixed;
-}
