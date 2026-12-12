@@ -1260,13 +1260,13 @@ body {
   color: var(--glacier);
 }
 #header {
-  background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragons-formation-1.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragons-formation-2.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragons-formation-3.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragon-solo.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragon-loop.gif'), linear-gradient(180deg, rgba(156,201,219,0.18) 0%, rgba(4,7,11,0) 100%);
+  background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragons-formation-1.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragons-formation-2.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragons-formation-3.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragon-solo.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragon-loop.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragon-coaster.gif'), linear-gradient(180deg, rgba(156,201,219,0.18) 0%, rgba(4,7,11,0) 100%);
 }
 #header {
-  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat;
 }
 #header {
-  background-position: 0 -8px, 0 -8px, 0 -8px, 0 -8px, 0 -8px, 0 0;
+  background-position: 0 -8px, 0 -8px, 0 -8px, 0 -8px, 0 -8px, 0 -8px, 0 0;
 }
 #header h1.heading, #header .heading {
   padding-bottom: 3em;

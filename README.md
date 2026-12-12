@@ -20,10 +20,11 @@ Work in progress. Tested so far:
 | `assets/animations/dragons-formation-1.gif` ... `-3.gif` | Header banner layers: a formation of three dragons flying right, one GIF per dragon so they stay light. |
 | `assets/animations/dragon-solo.gif` | Header banner layer: one dragon flying either direction, with long rests between passes. |
 | `assets/animations/dragon-loop.gif` | Header banner layer: a Night Fury or Light Fury doing a loop-the-loop. |
+| `assets/animations/dragon-coaster.gif` | Header banner layer: a dragon on a rollercoaster path that swoops up out of the top of the header and back down. |
 | `assets/animations/footer-roam-1.gif` ... `-6.gif` | Footer background layers: six dragons that wander across the footer at different sizes, speeds and directions, each on its own timing. |
 | `assets/alphabet/` | Optional extras, not used by the skin: the book's Viking alphabet as PNGs (`a`..`z`; `ij` and `uvw` share a glyph, as in the source chart). |
 
-The header dragons are my own simplified silhouettes of the show's species, in their canon colours: Night Fury (black, green glow), Light Fury (silver-white), Deadly Nadder (blue, yellow spikes), Monstrous Nightmare (red-orange), Gronckle (brown) and Hideous Zippleback (green, two heads). Each pass picks a species, so the same GIF shows different dragons over time.
+The header dragons are my own simplified silhouettes of the show's species, in their canon colours: Night Fury (black, green glow), Light Fury (silver-white), Deadly Nadder (blue, yellow spikes), Monstrous Nightmare (red-orange), Gronckle (brown) and Hideous Zippleback (green, two heads). Each pass picks a species, and each species flies at its own speed (Furies fastest, Gronckle slowest), so the same GIF shows different dragons over time.
 
 ## Using the skin
 
