@@ -1272,13 +1272,13 @@ body {
   padding-bottom: 3em;
 }
 #footer {
-  background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-1.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-2.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-3.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-4.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-5.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-6.gif'), linear-gradient(180deg, var(--slate) 0%, var(--night) 100%);
+  background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-1.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-2.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-3.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-4.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-5.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-6.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-7.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-roam-8.gif'), linear-gradient(180deg, var(--slate) 0%, var(--night) 100%);
 }
 #footer {
-  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat;
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, repeat;
 }
 #footer {
-  background-position: 0 100%, 0 100%, 0 100%, 0 100%, 0 100%, 0 100%, 0 0;
+  background-position: 0 100%, 0 100%, 0 100%, 0 100%, 0 100%, 0 100%, 0 100%, 0 100%, 0 0;
 }
 #footer * {
   background: transparent;
