@@ -1260,13 +1260,16 @@ body {
   color: var(--glacier);
 }
 #header {
-  background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragon.gif'), linear-gradient(180deg, rgba(156,201,219,0.18) 0%, rgba(4,7,11,0) 100%);
+  background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragons-flight.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragon-solo.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/dragon-loop.gif'), linear-gradient(180deg, rgba(156,201,219,0.18) 0%, rgba(4,7,11,0) 100%);
 }
 #header {
-  background-repeat: no-repeat, repeat;
+  background-repeat: no-repeat, no-repeat, no-repeat, repeat;
 }
 #header {
-  background-position: left top, 0 0;
+  background-position: 0 -8px, 0 -8px, 0 -8px, 0 0;
+}
+#header h1.heading, #header .heading {
+  padding-bottom: 3em;
 }
 #footer {
   background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/mist.gif'), linear-gradient(180deg, var(--slate) 0%, var(--night) 100%);
