@@ -1271,6 +1271,15 @@ body {
 #header h1.heading, #header .heading {
   padding-bottom: 3em;
 }
+#footer {
+  background-image: url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-flock.gif'), url('https://raw.githubusercontent.com/xburrito/AO3-HTTYD-skin/main/assets/animations/footer-solo.gif'), linear-gradient(180deg, var(--slate) 0%, var(--night) 100%);
+}
+#footer {
+  background-repeat: no-repeat, no-repeat, repeat;
+}
+#footer {
+  background-position: 0 100%, 0 35%, 0 0;
+}
 #footer * {
   background: transparent;
 }

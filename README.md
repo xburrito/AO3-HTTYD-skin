@@ -20,6 +20,7 @@ Work in progress. Tested so far:
 | `assets/animations/dragons-formation-1.gif` ... `-3.gif` | Header banner layers: a formation of three dragons flying right, one GIF per dragon so they stay light. |
 | `assets/animations/dragon-solo.gif` | Header banner layer: one dragon flying either direction, with long rests between passes. |
 | `assets/animations/dragon-loop.gif` | Header banner layer: a Night Fury or Light Fury doing a loop-the-loop. |
+| `assets/animations/footer-flock.gif`, `footer-solo.gif` | Footer background layers: a pair of dragons flying left and a solo dragon flying right, on their own timing so they don't mirror the header. |
 | `assets/alphabet/` | Optional extras, not used by the skin: the book's Viking alphabet as PNGs (`a`..`z`; `ij` and `uvw` share a glyph, as in the source chart). |
 
 The header dragons are my own simplified silhouettes of the show's species, in their canon colours: Night Fury (black, green glow), Light Fury (silver-white), Deadly Nadder (blue, yellow spikes), Monstrous Nightmare (red-orange), Gronckle (brown) and Hideous Zippleback (green, two heads). Each pass picks a species, so the same GIF shows different dragons over time.
